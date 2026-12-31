@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nama": "Budi",
+        "umur": 20
+    },
+    {
+        "id": 2,
+        "nama": "Andi",
+        "umur": 21
+    }
+]
